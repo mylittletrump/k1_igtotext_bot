@@ -1,0 +1,4 @@
+python-telegram-bot==21.6
+groq==0.11.0
+yt-dlp==2024.11.18
+httpx==0.27.2
